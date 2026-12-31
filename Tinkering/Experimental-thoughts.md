@@ -6,6 +6,9 @@
 
 ---
 
+> **Disclaimer:** This document is a conceptual architectural blueprint and technical research roadmap. The systems, workflows, and primitives described herein are designed strictly as deterministic LLM tooling to assist with acoustic auditing, technical orchestration, and engineering scaffolding—never to replace human creativity, musical artistry, or lived storytelling.
+
+
 ## 1. Abstract
 
 Modern AI-assisted audio pipelines suffer from two structural limitations: **cross-hardware floating-point non-determinism** in edge speech models, and **open-loop generative Digital Audio Workstation (DAW) workflows** that manipulate musical arrangements without awareness of vocal prosody or acoustic masking. We introduce **`pq-ableton-bridge`**, a zero-cloud, deterministic orchestration layer coupling **`tinyasr-spqt-pq`**—a zero-floating-point (`FP_OPS = 0`), Base-243 ternary speech recognition and rational ($p/q$) prosody extraction engine—with **`ableton-mcp-server`**, a 97-tool local Model Context Protocol (MCP) interface for Ableton Live 12. 
